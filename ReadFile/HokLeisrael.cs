@@ -41,6 +41,8 @@ namespace ReadFile
         {
             //string parentPath = @"D:\Eran\EranDoc\Android Develop\develop\HokLeisrael\html parashot";
             //string targetPath = @"D:\Eran\EranDoc\Android Develop\develop\HokLeisrael\finalParashotWifhHrefAndBold";
+
+
             //string parentPath = @"C:\Users\eran_cohen\Documents\GitHub\misc\HL\input";
             string parentPath = @"C:\Users\eran_cohen\Documents\GitHub\files-parser\ReadFile\assets\htmlParashot";
             string targetPath = @"C:\Users\eran_cohen\Documents\GitHub\misc\HL\output";
